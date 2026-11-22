@@ -1958,6 +1958,30 @@
           "status": "publish"
         }
       ]
+    },
+    "3TVzlFtXnvo": {
+      "title": "Why Do Millions Of Indians Still Struggle To Get Business Loans? Nitin Agarwal | TFD",
+      "processed_at": "2026-11-22T20:30:42.896450+00:00",
+      "posts": [
+        {
+          "language": "en",
+          "title": "Nitin Agarwal on the Navadhan Business Model Fixing Rural Credit",
+          "slug": "navadhan-business-model-nitin-agarwal",
+          "focus_keyword": "Navadhan business model",
+          "post_id": 7046,
+          "url": "https://thefoundersdream.in/navadhan-business-model-nitin-agarwal/",
+          "status": "publish"
+        },
+        {
+          "language": "hi",
+          "title": "करोड़ों उद्यमी बिजनेस लोन से वंचित क्यों हैं? Nitin Agarwal",
+          "slug": "business-loan-rural-fintech-nitin-agarwal-hindi",
+          "focus_keyword": "उद्यमी",
+          "post_id": 7048,
+          "url": "https://thefoundersdream.in/business-loan-rural-fintech-nitin-agarwal-hindi/",
+          "status": "publish"
+        }
+      ]
     }
   },
   "failed": {
