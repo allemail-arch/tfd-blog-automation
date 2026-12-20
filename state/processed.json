@@ -2319,6 +2319,31 @@
       "count": 1,
       "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "last_attempt": "2026-11-14T19:12:02.052478+00:00"
+    },
+    "lb0SisTtsLo": {
+      "count": 1,
+      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "last_attempt": "2026-12-20T18:00:43.712202+00:00"
+    },
+    "aOZXQP_Cf8w": {
+      "count": 1,
+      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "last_attempt": "2026-12-20T18:04:43.986713+00:00"
+    },
+    "Vd1LZeMaawo": {
+      "count": 1,
+      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "last_attempt": "2026-12-20T18:08:44.143210+00:00"
+    },
+    "INsW6vDqFI0": {
+      "count": 1,
+      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "last_attempt": "2026-12-20T18:12:44.292160+00:00"
+    },
+    "vRfJyO1gcS4": {
+      "count": 1,
+      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "last_attempt": "2026-12-20T18:16:44.471326+00:00"
     }
   }
 }
