@@ -2006,6 +2006,30 @@
           "status": "publish"
         }
       ]
+    },
+    "nqKjHtxrJJg": {
+      "title": "Can India Beat China? The Untold Story of India's Manufacturing Revolution | Mohit Jindal | TFD",
+      "processed_at": "2026-12-29T21:05:13.917841+00:00",
+      "posts": [
+        {
+          "language": "en",
+          "title": "Mohit Jindal: An Entrepreneur Success Story India Needs",
+          "slug": "mohit-jindal-entrepreneur-success-story-india",
+          "focus_keyword": "entrepreneur success story india",
+          "post_id": 7108,
+          "url": "https://thefoundersdream.in/mohit-jindal-entrepreneur-success-story-india/",
+          "status": "publish"
+        },
+        {
+          "language": "hi",
+          "title": "संघर्ष से सफलता की कहानी: मोहित जिंदल और SK Minerals की ग्रोथ",
+          "slug": "mohit-jindal-sk-minerals-success-story-hindi",
+          "focus_keyword": "संघर्ष से सफलता की कहानी",
+          "post_id": 7110,
+          "url": "https://thefoundersdream.in/mohit-jindal-sk-minerals-success-story-hindi/",
+          "status": "publish"
+        }
+      ]
     }
   },
   "failed": {
@@ -2383,11 +2407,6 @@
       "count": 1,
       "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "last_attempt": "2026-12-22T20:14:38.794800+00:00"
-    },
-    "nqKjHtxrJJg": {
-      "count": 1,
-      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "last_attempt": "2026-12-25T11:05:28.058949+00:00"
     },
     "Njkp7VIj2kA": {
       "count": 1,
