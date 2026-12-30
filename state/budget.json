@@ -19,10 +19,10 @@
       "calls": 204
     },
     "2026-12": {
-      "input_tokens": 254932,
-      "output_tokens": 101026,
-      "inr": 145.7799,
-      "calls": 17
+      "input_tokens": 349653,
+      "output_tokens": 128204,
+      "inr": 190.011,
+      "calls": 22
     }
   }
 }
