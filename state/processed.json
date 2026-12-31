@@ -2078,6 +2078,30 @@
           "status": "publish"
         }
       ]
+    },
+    "olp96BxWJpA": {
+      "title": "How Your Date Of Birth Reveals Your Personality, Potential And Future | Rakshit Singhal | TFD",
+      "processed_at": "2026-12-31T20:43:27.508322+00:00",
+      "posts": [
+        {
+          "language": "en",
+          "title": "Rakshit Singhal Interview: Vastu, Astrology, Karma & Success",
+          "slug": "rakshit-singhal-interview-vastu-astrology-karma",
+          "focus_keyword": "Rakshit Singhal interview",
+          "post_id": 7150,
+          "url": "https://thefoundersdream.in/rakshit-singhal-interview-vastu-astrology-karma/",
+          "status": "publish"
+        },
+        {
+          "language": "hi",
+          "title": "Rakshit Singhal इंटरव्यू: वास्तु, प्रारब्ध और सबकॉन्शियस माइंड की कहानी",
+          "slug": "rakshit-singhal-vastu-interview-hindi",
+          "focus_keyword": "Rakshit Singhal इंटरव्यू",
+          "post_id": 7152,
+          "url": "https://thefoundersdream.in/rakshit-singhal-vastu-interview-hindi/",
+          "status": "publish"
+        }
+      ]
     }
   },
   "failed": {
@@ -2470,11 +2494,6 @@
       "count": 1,
       "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "last_attempt": "2026-12-25T11:17:28.657966+00:00"
-    },
-    "olp96BxWJpA": {
-      "count": 1,
-      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "last_attempt": "2026-12-31T11:34:11.125676+00:00"
     },
     "KR280JjB28g": {
       "count": 1,
