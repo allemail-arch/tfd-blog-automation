@@ -2506,14 +2506,29 @@
       "last_attempt": "2026-12-31T11:42:11.436768+00:00"
     },
     "XRFlF_7TQuo": {
-      "count": 1,
-      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "last_attempt": "2026-12-31T11:46:11.583231+00:00"
+      "count": 2,
+      "reason": "401 invalid x-api-key (request_id: req_011Cibdg43WSqgDLJQwSimvS, path: /v1/messages, type: authentication_error)",
+      "last_attempt": "2027-01-01T11:39:55.772785+00:00"
     },
     "hSIzWHdSGFY": {
+      "count": 2,
+      "reason": "401 invalid x-api-key (request_id: req_011CibdjzUYqvDNqS3gm5mYk, path: /v1/messages, type: authentication_error)",
+      "last_attempt": "2027-01-01T11:40:49.200162+00:00"
+    },
+    "Iyf-k3hG53A": {
       "count": 1,
-      "reason": "HTTPSConnectionPool(host='thefoundersdream.in', port=443): Max retries exceeded with url: /wp-json/tfd/v1/publish (Caused by NewConnectionError(\"HTTPSConnection(host='thefoundersdream.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "last_attempt": "2026-12-31T11:50:11.796708+00:00"
+      "reason": "401 invalid x-api-key (request_id: req_011CibdfjxKiyov11hJRH1Ng, path: /v1/messages, type: authentication_error)",
+      "last_attempt": "2027-01-01T11:39:51.580860+00:00"
+    },
+    "isaPAYknUwE": {
+      "count": 1,
+      "reason": "401 invalid x-api-key (request_id: req_011CibdtD7HsN1am5nkdNeYb, path: /v1/messages, type: authentication_error)",
+      "last_attempt": "2027-01-01T11:42:40.682444+00:00"
+    },
+    "DLqTacYbvGE": {
+      "count": 1,
+      "reason": "401 invalid x-api-key (request_id: req_011CibdtYNB1BH5ztSUpvCP8, path: /v1/messages, type: authentication_error)",
+      "last_attempt": "2027-01-01T11:42:45.185287+00:00"
     }
   }
 }
